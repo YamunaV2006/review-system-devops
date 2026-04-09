@@ -22,11 +22,7 @@ app.put("/edit/:index", (req, res) => {
   res.send("Review Updated");
 });
 
-// DELETE
-app.delete("/delete/:index", (req, res) => {
-  reviews.splice(req.params.index, 1);
-  res.send("Review Deleted");
-});
+
 
 app.listen(3000, () => {
   console.log("Server running on port 3000");
